@@ -144,7 +144,6 @@ export default function MealsScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
       >
-        {/* Header with Summary */}
         <Animated.View entering={FadeInDown.duration(600)} style={styles.header}>
           <ThemedText style={styles.headerTitle}>Meals</ThemedText>
           <View style={styles.summaryCard}>
