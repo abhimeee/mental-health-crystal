@@ -35,6 +35,41 @@ npm run reset-project
 
 This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
 
+## AI Pet Companion Setup
+
+This app includes an AI-powered pet companion that helps diabetic kids manage their condition.
+
+### Option 1: Using Anthropic Claude API (Requires API Key)
+
+1. Get an Anthropic API key from [Anthropic Console](https://console.anthropic.com/)
+2. Create a `.env` file in the project root (copy from `.env.example`)
+3. Add your API key: `EXPO_PUBLIC_ANTHROPIC_API_KEY=your_key_here`
+4. Restart the Expo development server
+
+The app uses Claude 3.5 Haiku for cost efficiency while maintaining quality responses.
+
+### Option 2: Test Mode (No API Key Required)
+
+The app will automatically use enhanced fallback messages when no API key is provided. These messages are:
+- Context-aware based on time of day and glucose levels
+- Varied and randomized for natural feel
+- Supportive and encouraging for diabetic kids
+- Include time-based reminders for meals and checks
+
+To force test mode (even with API key), add to `.env`:
+```
+EXPO_PUBLIC_USE_TEST_MODE=true
+```
+
+### Features
+
+The pet will:
+- Understand the context of a diabetic child
+- Provide time-based nudges and reminders (meal times, insulin checks, etc.)
+- Act as a supportive caretaker that's always there
+- Adapt messages based on current glucose levels and health metrics
+- Use smart fallback messages when API is unavailable
+
 ## Learn more
 
 To learn more about developing your project with Expo, look at the following resources:

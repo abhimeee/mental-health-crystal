@@ -24,10 +24,31 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="metrics"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: 'Metrics',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="chart.bar.fill" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="pet"
+        options={{
+          title: 'Crystal',
+          tabBarIcon: ({ color }) => <IconSymbol size={32} name="sparkles" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="meals"
+        options={{
+          title: 'Meals',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="fork.knife" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="insulin"
+        options={{
+          title: 'Insulin',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="syringe" color={color} />,
         }}
       />
     </Tabs>
